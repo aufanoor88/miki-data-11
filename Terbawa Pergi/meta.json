@@ -1,0 +1,39 @@
+{
+  "title": "Terbawa Pergi",
+  "description": "M5:E18 — Kano Mickey dan Minnie membawa mereka bertualang",
+  "tags": [
+    "Musim 5",
+    "M5:E18"
+  ],
+  "sourceFile": "Terbawa Pergi.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 74,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M5E18:7e9d6a6a-eda1-41c4-a4ab-528bc59e6e3b",
+  "createdAt": "2026-01-01T10:27:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
