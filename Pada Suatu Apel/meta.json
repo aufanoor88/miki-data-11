@@ -1,0 +1,57 @@
+{
+  "title": "Pada Suatu Apel",
+  "description": "M1:E19 — Upaya Mickey agar semua orang tersenyum, terhenti ketika Penyihir Jahat mengantarkan apel beracun.",
+  "tags": [
+    "The Wonderful World of Mickey Mouse",
+    "M1:E19"
+  ],
+  "sourceFile": "S01E019_Pada Suatu Apel.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 3,
+      "default": true
+    },
+    {
+      "id": "indonesia_2",
+      "lang": "id",
+      "label": "Indonesia #2",
+      "file": "subs/indonesia_2.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 88,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 127,
+      "default": false
+    }
+  ],
+  "posterSource": "disneyplus:M1E19:df7fb5d8-eefc-442a-a0ea-892815d55061",
+  "createdAt": "2026-01-01T10:08:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
