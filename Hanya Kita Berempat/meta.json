@@ -1,0 +1,57 @@
+{
+  "title": "Hanya Kita Berempat",
+  "description": "M1:E10 — Kebohongan kecil Donald dan Daisy menjadi masalah besar ketika mereka coba menghindari kencan ganda.",
+  "tags": [
+    "The Wonderful World of Mickey Mouse",
+    "M1:E10"
+  ],
+  "sourceFile": "S01E010_Hanya Kita Berempat.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 2,
+      "default": true
+    },
+    {
+      "id": "indonesia_2",
+      "lang": "id",
+      "label": "Indonesia #2",
+      "file": "subs/indonesia_2.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 81,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 119,
+      "default": false
+    }
+  ],
+  "posterSource": "disneyplus:M1E10:4154965d-12e6-4128-9da4-c2317c2fb897",
+  "createdAt": "2026-01-01T10:17:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
