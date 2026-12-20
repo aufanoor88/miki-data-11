@@ -1,0 +1,57 @@
+{
+  "title": "Mengamati Burung",
+  "description": "M1:E14 — Saat Minnie memotret burung yang sulit ditangkap membuat Mickey bahaya, dia harus selamatkannya.",
+  "tags": [
+    "The Wonderful World of Mickey Mouse",
+    "M1:E14"
+  ],
+  "sourceFile": "S01E014_Mengamati Burung.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 4,
+      "default": true
+    },
+    {
+      "id": "indonesia_2",
+      "lang": "id",
+      "label": "Indonesia #2",
+      "file": "subs/indonesia_2.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 63,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 128,
+      "default": false
+    }
+  ],
+  "posterSource": "disneyplus:M1E14:1fb5ca92-c04e-40f1-a10c-704c62b465cb",
+  "createdAt": "2026-01-01T10:13:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
