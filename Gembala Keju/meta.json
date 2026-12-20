@@ -1,0 +1,57 @@
+{
+  "title": "Gembala Keju",
+  "description": "M1:E1 — Mickey Tikus mencoba bertengkar dengan kawanan yang berharga, tapi Peg-Leg Pete menghalanginya.",
+  "tags": [
+    "The Wonderful World of Mickey Mouse",
+    "M1:E1"
+  ],
+  "sourceFile": "S01E001_Gembala Keju.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 6,
+      "default": true
+    },
+    {
+      "id": "indonesia_2",
+      "lang": "id",
+      "label": "Indonesia #2",
+      "file": "subs/indonesia_2.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 115,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 137,
+      "default": false
+    }
+  ],
+  "posterSource": "disneyplus:M1E1:092b9cb3-339d-4b0b-84ab-f1f4d3fc650b",
+  "createdAt": "2026-01-01T10:26:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
