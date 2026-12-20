@@ -1,0 +1,57 @@
+{
+  "title": "Pengawal Kecil Pemberani",
+  "description": "M1:E7 — Mickey mendambakan jadi ksatria, tapi mendapati reputasi heroik bos barunya ternyata hanya dongeng.",
+  "tags": [
+    "The Wonderful World of Mickey Mouse",
+    "M1:E7"
+  ],
+  "sourceFile": "S01E007_Pengawal Kecil Pemberani.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 7,
+      "default": true
+    },
+    {
+      "id": "indonesia_2",
+      "lang": "id",
+      "label": "Indonesia #2",
+      "file": "subs/indonesia_2.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 84,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 119,
+      "default": false
+    }
+  ],
+  "posterSource": "disneyplus:M1E7:0c4dc2ed-5688-4d0a-a9a5-96ac8397ec7e",
+  "createdAt": "2026-01-01T10:20:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
