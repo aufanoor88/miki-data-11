@@ -1,0 +1,57 @@
+{
+  "title": "Aksi menghilang",
+  "description": "M1:E18 — Mickey berusaha selamtkan Minnie setelah secara tidak sengaja buatnya hilang dengan tongkat ajaib.",
+  "tags": [
+    "The Wonderful World of Mickey Mouse",
+    "M1:E18"
+  ],
+  "sourceFile": "S01E018_Aksi menghilang.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 4,
+      "default": true
+    },
+    {
+      "id": "indonesia_2",
+      "lang": "id",
+      "label": "Indonesia #2",
+      "file": "subs/indonesia_2.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 101,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 130,
+      "default": false
+    }
+  ],
+  "posterSource": "disneyplus:M1E18:f6dae622-7862-4a60-9483-2c3b0116c1e2",
+  "createdAt": "2026-01-01T10:09:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
