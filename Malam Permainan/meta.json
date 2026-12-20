@@ -1,0 +1,57 @@
+{
+  "title": "Malam Permainan",
+  "description": "M1:E20 — Teman-teman Mickey dalam bahaya setelah dia mencoba memperindah malam permainan mingguan mereka.",
+  "tags": [
+    "The Wonderful World of Mickey Mouse",
+    "M1:E20"
+  ],
+  "sourceFile": "S01E020_Malam Permainan.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 5,
+      "default": true
+    },
+    {
+      "id": "indonesia_2",
+      "lang": "id",
+      "label": "Indonesia #2",
+      "file": "subs/indonesia_2.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 91,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 109,
+      "default": false
+    }
+  ],
+  "posterSource": "disneyplus:M1E20:0dd0fbee-079a-4b06-93f6-5a285b6e7bbe",
+  "createdAt": "2026-01-01T10:07:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
